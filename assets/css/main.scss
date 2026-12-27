@@ -1,0 +1,52 @@
+---
+---
+
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
+@import
+    "vendor/breakpoint/breakpoint",
+
+    "themes",
+    "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
+    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
+
+    "include/mixins",
+    "vendor/susy/susy",
+
+    "layout/reset",
+    "layout/base",
+
+    "include/utilities",
+    "layout/tables",
+    "layout/buttons",
+    "layout/notices",
+    "layout/masthead",
+    "layout/navigation",
+    "layout/footer",
+    "syntax",
+
+    "layout/forms",
+
+    "layout/page",
+    "layout/archive",
+    "layout/sidebar"
+;
+
+/* CV page: dates on the right, stacked on phones */
+.cv h2 { margin-top: 1.6em; }
+.cv .entry { margin-bottom: 1.2em; }
+.cv .entry p { margin: 0.1em 0; }
+.cv .row { display: flex; justify-content: space-between; align-items: baseline; gap: 0.2em 1em; flex-wrap: wrap; }
+.cv .date { color: #7a8288; white-space: nowrap; font-size: 0.9em; }
+.cv ul.list li .row { flex-wrap: nowrap; }
+.cv ul.list li .row > span:first-child { flex: 1 1 auto; min-width: 0; }
+.cv .pub a { word-break: break-all; }
+@media (max-width: 600px) {
+  .cv .row, .cv ul.list li .row { flex-direction: column; flex-wrap: wrap; gap: 0; }
+  .cv .date { white-space: normal; }
+}
