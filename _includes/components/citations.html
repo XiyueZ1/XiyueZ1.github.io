@@ -7,6 +7,9 @@ Recommended citation: {{ include.citation }}<br />
 {% if include.paperurl %}
 {% capture block %}{{ block }}<a href="{{ include.paperurl }}">Download Paper</a> | {% endcapture %}
 {% endif %}
+{% if include.dataurl %}
+{% capture block %}{{ block }}<a href="{{ include.dataurl }}">Data and Code</a> | {% endcapture %}
+{% endif %}
 {% if include.slidesurl %}
 {% capture block %}{{ block }}<a href="{{ include.slidesurl }}">Download Slides</a> | {% endcapture %}
 {% endif %}
