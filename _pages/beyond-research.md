@@ -14,10 +14,10 @@ Swimming has been my favourite sport since 2025. To make it easier to check the 
 <img src="/images/swim-cap.svg" alt="" style="height:1.1em; vertical-align:-0.2em; margin-right:0.35em;">[PEPS pool schedule to calendar](https://xiyuez1.github.io/UL-PEPS-piscine-subscription/?lang=en)
 
 <details markdown="1" style="margin-left:2.5em;">
-<summary><strong>My personal bests</strong></summary>
-
-**50 m pool**
-{: style="margin:0.6em 0 0.2em;"}
+<summary style="font-size:0.9em;">My personal bests</summary>
+  
+50 m pool
+{: style="margin:0.6em 0 0.2em; font-size:0.85em;"}
 
 | Event | Time | Date |
 |:--|--:|--:|
@@ -26,8 +26,8 @@ Swimming has been my favourite sport since 2025. To make it easier to check the 
 | 1000 m freestyle | 23:42 | Oct 9, 2026 |
 | 50 m breaststroke | 1:01 | Nov 6, 2026 |
 
-**25 m pool**
-{: style="margin:0.6em 0 0.2em;"}
+25 m pool
+{: style="margin:0.6em 0 0.2em; font-size:0.85em;"}
 
 | Event | Time | Date |
 |:--|--:|--:|
