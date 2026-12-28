@@ -63,7 +63,7 @@ redirect_from:
   <li><div class="row"><span>Honourable Mention in 2nd “Sharing Cup” Undergraduate Innovation Competition of Science and Technology Resources Sharing Service, China National Science and Technology Infrastructure Center</span><span class="date">Dec 2014</span></div></li>
   <li><div class="row"><span>First-class Award of Mathematical Modelling Contest (2/206 teams), Beijing Institute of Technology</span><span class="date">Jun 2014</span></div></li>
   <li><div class="row"><span>Second-class Award of Beijing Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM), China Society for Industrial and Applied Mathematics (CSIAM)</span><span class="date">Oct 2013</span></div></li>
-  <li><div class="row"><span>Third-Class Award of Mathematical Modelling Contest, Beijing Institute of Technology</span><span class="date">Jun 2013</span></div></li>
+  <li><div class="row"><span>Third-class Award of Mathematical Modelling Contest, Beijing Institute of Technology</span><span class="date">Jun 2013</span></div></li>
 </ul>
 
 <!-- Work Experience -->
