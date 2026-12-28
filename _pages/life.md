@@ -6,18 +6,18 @@ redirect_from:
   - /life.html
 ---
 
-Things I make and love outside work.
+Things outside work.
 
-## Tools for Québec City
+## Tools for Living in Québec City
 
-* [PEPS pool schedule to calendar](https://github.com/XiyueZ1/UL-PEPS-piscine-calendar). Turns the Université Laval PEPS free swim schedule into a calendar file.
+* [PEPS pool schedule to calendar](https://github.com/XiyueZ1/UL-PEPS-piscine-calendar). Subscribe to the Université Laval PEPS swim schedule in your own calendar.
 
 ## Games
 
 I enjoy simulation and management games. I made some small tools for The Sims 4, Pokopia and One Hour One Life.
 
-* [Game tools](https://daisukez665.github.io/)
+* [Game tools website](https://daisukez665.github.io/)
 
-## Pets
+## Pet
 
-In memory of my cat, [猪排 JuPie](https://xiyuez1.github.io/zhupai/).
+In memory of my cat, [猪排 Ju-Pie](https://xiyuez1.github.io/zhupai/).
