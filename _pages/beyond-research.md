@@ -9,12 +9,14 @@ redirect_from:
 
 ## Swimming
 
-* <img src="/images/swim-cap.svg" alt="" style="height:1.1em; vertical-align:-0.2em; margin-right:0.35em;">[PEPS pool schedule to calendar](https://xiyuez1.github.io/UL-PEPS-piscine-subscription/?lang=en). Subscribe to the Université Laval PEPS swim schedule in your own calendar.
-<details markdown="1">
-<summary><strong>Personal bests</strong></summary>
+* Swimming has been my favourite sport since 2025. To make it easier to check the Université Laval pool hours, I made a tool that adds them to your own calendar.
+* <img src="/images/swim-cap.svg" alt="" style="height:1.1em; vertical-align:-0.2em; margin-right:0.35em;">[PEPS pool schedule to calendar](https://xiyuez1.github.io/UL-PEPS-piscine-subscription/?lang=en). 
+
+<details markdown="1" style="margin-left:2.5em;">
+<summary><strong>My personal bests</strong></summary>
 
 **50 m pool**
-
+{: style="margin:0.6em 0 0.2em;"}
 | Event | Time | Date |
 |:--|--:|--:|
 | 50 m freestyle | 0:49 | Nov 6, 2026 |
@@ -23,7 +25,7 @@ redirect_from:
 | 50 m breaststroke | 1:01 | Nov 6, 2026 |
 
 **25 m pool**
-
+{: style="margin:0.6em 0 0.2em;"}
 | Event | Time | Date |
 |:--|--:|--:|
 | 25 m freestyle | 0:22 | Nov 1, 2026 |
