@@ -48,8 +48,8 @@ redirect_from:
   <li><div class="row"><span>X. Zhang, P. Tremblay. Aging of Amateur Singers and Non-singers: from Behaviour to Resting-state Connectivity. CERVOLET Journal Club, CERVO Brain Research Center's Student Association.</span><span class="date">Oct 2023</span></div></li>
   <li><div class="row"><span>X. Zhang, P. Tremblay. Aging of Resting-state Networks in Amateur Singers and Non-singers. The Organization for Human Brain Mapping (OHBM) Annual Meeting 2023.</span><span class="date">Jul 2023</span></div></li>
   <li><div class="row"><span>X. Zhang, P. Tremblay. Aging of Resting-state Networks in Amateur Singers and Non-singers: Preliminary Results. The 2022 Scientific Day of the Center for Research on Brain, Language and Music (CRBLM).</span><span class="date">May 6, 2022</span></div></li>
+    <li><div class="row"><span>X. Zhang, P. Tremblay. The Protective Effect of Singing on Communication and Cognition in Aging: Behavioural and Brain-Imaging Data Analysis. The International Society for the Neurobiology of Language (SNL) 2021 Annual Meeting</span><span class="date">Oct 5 – 8, 2021</span></div></li>
   <li><div class="row"><span>X. Zhang, P. Tremblay. Sing More to Delay Speech Perception Decline in Aging? Behavioral and Brain-Imaging Data Analysis. CERVOLET Journal Club, CERVO Brain Research Center's Student Association.</span><span class="date">Aug 2021</span></div></li>
-  <li><div class="row"><span>X. Zhang, P. Tremblay. The Protective Effect of Singing on Communication and Cognition in Aging: Behavioural and Brain-Imaging Data Analysis. The International Society for the Neurobiology of Language (SNL) 2021 Annual Meeting</span><span class="date">Oct 5 – 8, 2021</span></div></li>
 </ul>
 
 <!-- Honours & Awards -->
