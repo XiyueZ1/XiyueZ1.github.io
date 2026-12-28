@@ -11,7 +11,16 @@ redirect_from:
 
 * <img src="/images/swim-cap.svg" alt="" style="height:1.1em; vertical-align:-0.2em; margin-right:0.35em;">[PEPS pool schedule to calendar](https://xiyuez1.github.io/UL-PEPS-piscine-subscription/?lang=en). Subscribe to the Université Laval PEPS swim schedule in your own calendar.
 <details markdown="1">
-<summary><strong>Personal bests, 2026</strong></summary>
+<summary><strong>Personal bests</strong></summary>
+
+**50 m pool**
+
+| Event | Time | Date |
+|:--|--:|--:|
+| 50 m freestyle | 0:49 | Nov 6, 2026 |
+| 100 m freestyle | 1:58 | Oct 30, 2026 |
+| 1000 m freestyle | 23:42 | Oct 9, 2026 |
+| 50 m breaststroke | 1:01 | Nov 6, 2026 |
 
 **25 m pool**
 
@@ -28,17 +37,6 @@ redirect_from:
 | 50 m breaststroke | 0:56 | Nov 4, 2026 |
 | 100 m breaststroke | 2:20 | Nov 8, 2026 |
 | 25 m butterfly | 0:27 | Nov 19, 2026 |
-
-**50 m pool**
-
-| Event | Time | Date |
-|:--|--:|--:|
-| 50 m freestyle | 0:49 | Nov 6, 2026 |
-| 100 m freestyle | 1:58 | Oct 30, 2026 |
-| 1000 m freestyle | 23:42 | Oct 9, 2026 |
-| 50 m breaststroke | 1:01 | Nov 6, 2026 |
-
-Mostly timed with an Apple Watch.
 
 </details>
   
