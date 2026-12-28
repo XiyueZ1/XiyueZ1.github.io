@@ -68,3 +68,9 @@ html {
     font-size: 16px;
   }
 }
+
+/* Publications list: smaller titles and text */
+.list__item .archive__item-title { font-size: 1.05em; line-height: 1.35; }
+.list__item .archive__item,
+.list__item .archive__item p { font-size: 0.9rem; }
+.list__item { margin-bottom: 0.6em; }
