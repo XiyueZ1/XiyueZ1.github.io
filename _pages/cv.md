@@ -114,15 +114,6 @@ redirect_from:
   <p class="detail">Built a combined machine learning classification model to discern fMRI brain image data based on cognitive states (reading and resting-state). Evaluated the performance of multiple kinds of classifiers using different algorithms.</p>
 </div>
 
-<!-- Skills -->
-<h2>Skills</h2>
-<ul class="list">
-  <li><strong>Neuroimaging tools:</strong> AFNI, FSL</li>
-  <li><strong>Programming:</strong> Shell Script, MATLAB, R, Python, C/C++/C#, SAS, vibe coding</li>
-  <li><strong>Languages:</strong> Mandarin Chinese (Native), English (Full professional proficiency), French (Elementary proficiency)</li>
-</ul>
-
-
 <!-- Certifications -->
 <h2>Certifications</h2>
 <ul class="list">
@@ -132,5 +123,15 @@ redirect_from:
   <li><div class="row"><span>ODM (Operational Data Model) Implementation Certification of Achievement, CDISC</span><span class="date">Nov 2020</span></div></li>
   <li><div class="row"><span>Medidata Rave Certified Study Builder</span><span class="date">Apr 2018</span></div></li>
 </ul>
+
+<!-- Skills -->
+<h2>Skills</h2>
+<ul class="list">
+  <li><strong>Neuroimaging tools:</strong> AFNI, FSL</li>
+  <li><strong>Programming:</strong> Shell Script, MATLAB, R, Python, C/C++/C#, SAS</li>
+  <li><strong>AI tools:</strong>  LLM assisted software development.</li>
+  <li><strong>Languages:</strong> Mandarin Chinese (Native), English (Full professional proficiency), French (Elementary proficiency)</li>
+</ul>
+
 
 </div>
