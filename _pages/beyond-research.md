@@ -9,7 +9,7 @@ redirect_from:
 
 ## Tools for Living in Québec City
 
-* [PEPS pool schedule to calendar](https://github.com/XiyueZ1/UL-PEPS-piscine-calendar). Subscribe to the Université Laval PEPS swim schedule in your own calendar.
+* [PEPS pool schedule to calendar](https://xiyuez1.github.io/UL-PEPS-piscine-subscription/). Subscribe to the Université Laval PEPS swim schedule in your own calendar.
 
 ## Games
 
