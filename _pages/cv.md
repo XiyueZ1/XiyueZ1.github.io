@@ -128,8 +128,8 @@ redirect_from:
 <ul class="list">
     <li><div class="row"><span>Psychological First Aid: Caring for Others, Canadian Red Cross</span><span class="date">Dec 2026</span></div></li>
   <li><div class="row"><span>Psychological First Aid: Self-Care, Canadian Red Cross</span><span class="date">Oct 2026</span></div></li>
-  <li><div class="row"><span>CDASH Implementation Certification of Achievement, CDISC</span><span class="date">Dec 2020</span></div></li>
-  <li><div class="row"><span>ODM Implementation Certification of Achievement, CDISC</span><span class="date">Nov 2020</span></div></li>
+  <li><div class="row"><span>CDASH (Clinical Data Acquisition Standards Harmonization) Implementation Certification of Achievement, CDISC (Clinical Data Interchange Standards Consortium)</span><span class="date">Dec 2020</span></div></li>
+  <li><div class="row"><span>ODM (Operational Data Model) Implementation Certification of Achievement, CDISC</span><span class="date">Nov 2020</span></div></li>
   <li><div class="row"><span>Medidata Rave Certified Study Builder</span><span class="date">Apr 2018</span></div></li>
 </ul>
 
