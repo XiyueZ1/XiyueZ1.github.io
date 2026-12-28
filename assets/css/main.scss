@@ -61,3 +61,10 @@
     padding-top: 0;
   }
 }
+
+/* Smaller text on wide screens so more fits on one page (template default is 18px) */
+html {
+  @include breakpoint($medium) {
+    font-size: 16px;
+  }
+}
