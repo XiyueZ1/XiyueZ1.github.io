@@ -1,6 +1,9 @@
 # Order of the links in the top navigation bar.
 
 main:
+  - title: "Home"
+    url: /
+
   - title: "Publications"
     url: /publications/
 
