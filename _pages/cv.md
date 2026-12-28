@@ -116,9 +116,9 @@ redirect_from:
 <h2>Skills</h2>
 <ul class="list">
   <li><strong>Neuroimaging tools:</strong> AFNI, FSL</li>
-  <li><strong>Programming languages:</strong> Shell Script, MATLAB, R, Python, C/C++/C#, SAS</li>
+  <li><strong>Programming:</strong> Shell Script, MATLAB, R, Python, C/C++/C#, SAS, vibe coding</li>
   <li><strong>Clinical skills:</strong> experimental design, fMRI, EEG, TMS</li>
-  <li><strong>Languages:</strong> Mandarin Chinese (Native), English (Full professional proficiency), French (Elementary proficiency)*</li>
+  <li><strong>Languages:</strong> Mandarin Chinese (Native), English (Full professional proficiency), French (Elementary proficiency)</li>
 </ul>
 
 
