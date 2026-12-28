@@ -13,7 +13,7 @@ Swimming has been my favourite sport since 2025. To make it easier to check the 
 
 <img src="/images/swim-cap.svg" alt="" style="height:1.1em; vertical-align:-0.2em; margin-right:0.35em;">[PEPS pool schedule to calendar](https://xiyuez1.github.io/UL-PEPS-piscine-subscription/?lang=en)
 
-<details markdown="1" style="margin-left:1.78em;">
+<details markdown="1" style="margin-left:1.2em;">
 <summary style="font-size:0.9em;">My personal bests</summary>
   
 50 m pool
