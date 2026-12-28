@@ -23,7 +23,7 @@ repository               : "XiyueZ1/XiyueZ1.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : 
+  avatar           : "profile.jpg"
   name             : "Xiyue Zhang, Ph.D."
   pronouns         : # example: "she/her"  
   bio              : "Neuroscientist. Neuroimaging, cognitive aging and clinical trial data."
