@@ -7,8 +7,6 @@ redirect_from:
   - /life.html
 ---
 
-Things outside work.
-
 ## Tools for Living in Québec City
 
 * [PEPS pool schedule to calendar](https://github.com/XiyueZ1/UL-PEPS-piscine-calendar). Subscribe to the Université Laval PEPS swim schedule in your own calendar.
