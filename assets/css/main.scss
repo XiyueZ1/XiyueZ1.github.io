@@ -50,3 +50,14 @@
   .cv .row, .cv ul.list li .row { flex-direction: column; flex-wrap: wrap; gap: 0; }
   .cv .date { white-space: normal; }
 }
+
+/* Keep the footer below the page so it never covers the sidebar links */
+.page__footer { position: static; }
+@media screen and (min-width: $sidebar-screen-min-width) {
+  .sidebar {
+    position: static;
+    height: auto;
+    overflow: visible;
+    padding-top: 0;
+  }
+}
