@@ -10,6 +10,8 @@ redirect_from:
 
 {% include base_path %}
 
+<p><a href="/files/Xiyue_Zhang_CV.pdf" class="btn btn--primary">Download CV (PDF)</a></p>
+
 <div class="cv" markdown="0">
 <!-- Education -->
 <h2>Education</h2>
@@ -22,13 +24,13 @@ redirect_from:
 </div>
 
 <div class="entry">
-  <div class="row"><span><strong>Master of Science</strong> in Biomedical Engineering, Minor in Electrical and Computer Engineering</span></div>
+  <div class="row"><span><strong>Master of Science (M.Sc.)</strong> in Biomedical Engineering, Minor in Electrical and Computer Engineering</span></div>
   <div class="row"><span><strong>University of Florida</strong>, Gainesville, FL, USA</span><span class="date">Aug 2015 – May 2017 &nbsp;|&nbsp; GPA: 3.65/4</span></div>
   <p class="detail">Courses: Neural Engineering, Elements of Machine Intelligence, Machine Learning in Health Science, Biomedical Image Analysis and Imaging Informatics, MRI and Spectroscopy in Living Systems, Statistical Methods for BME.</p>
 </div>
 
 <div class="entry">
-  <div class="row"><span><strong>Bachelor of Engineering</strong> in Biomedical Engineering</span><span class="date">Aug 2011 – Jun 2015</span></div>
+  <div class="row"><span><strong>Bachelor of Engineering (B.Eng.)</strong> in Biomedical Engineering</span><span class="date">Aug 2011 – Jun 2015</span></div>
   <div class="row"><span><strong>Beijing Institute of Technology</strong>, Beijing, China</span><span class="date">GPA: 3.38/4 (Overall), 3.68/4 (Major)</span></div>
 </div>
 
