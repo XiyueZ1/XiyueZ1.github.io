@@ -92,25 +92,25 @@ redirect_from:
 
 <div class="entry">
   <p><strong>Compartmental Modelling Simulation for Predicting Recruitment of Peripheral Nervous System (PNS) Nerve Fibers in Rats Using NEURON software</strong></p>
-  <div class="row"><span>Supervisor: Prof. Aysegul Gunduz, Prof. Erin Patrick</span><span class="date">Gainesville, FL, USA, Feb 2017 – Apr 2017</span></div>
+  <div class="row"><span>University of Florida</span><span class="date">Gainesville, FL, USA, Feb 2017 – Apr 2017</span></div>
   <p class="detail">Simulate compound action potentials (CAP) by different pulse stimulus using NEURON software. Check whether the proposed compartmental models match the results of experiments on rats.</p>
 </div>
 
 <div class="entry">
   <p><strong>Automated System for Lung Cancer Image Classification Based on Support Vector Machine (SVM)</strong></p>
-  <div class="row"><span>Supervisor: Prof. Lin Yang</span><span class="date">Gainesville, FL, USA, Mar 2016 – Apr 2016</span></div>
+  <div class="row"><span>University of Florida</span><span class="date">Gainesville, FL, USA, Mar 2016 – Apr 2016</span></div>
   <p class="detail">Built an SVM-based classification pipeline for histopathology images (Watershed, Hough Transform) and developed a GUI in MATLAB.</p>
 </div>
 
 <div class="entry">
   <p><strong>Neural Decoding projects</strong></p>
-  <div class="row"><span>Supervisor: Prof. Aysegul Gunduz</span><span class="date">Gainesville, FL, USA, Feb 2016 – Apr 2016</span></div>
+  <div class="row"><span>University of Florida</span><span class="date">Gainesville, FL, USA, Feb 2016 – Apr 2016</span></div>
   <p class="detail">Analyzed monkey EEG signals using spike-sorting algorithms (PCA, k-means) and decoded EEG responses in a BCI P300 speller and a sensorimotor-rhythm-based cursor control task.</p>
 </div>
 
 <div class="entry">
   <p><strong>Classifying Cognitive States of fMRI Brain Images by Machine Learning Methods</strong></p>
-  <div class="row"><span>Supervisor: Prof. Parisa Rashidi</span><span class="date">Gainesville, FL, USA, Sep 2015-Dec 2015</span></div>
+  <div class="row"><span>University of Florida</span><span class="date">Gainesville, FL, USA, Sep 2015 – Dec 2015</span></div>
   <p class="detail">Built a combined machine learning classification model to discern fMRI brain image data based on cognitive states (reading and resting-state). Evaluated the performance of multiple kinds of classifiers using different algorithms.</p>
 </div>
 
