@@ -54,3 +54,5 @@ I enjoy simulation and management games. I made some small tools for The Sims 4,
 ## Pet
 
 In memory of my cat, [猪排 Ju-Pie](https://xiyuez1.github.io/zhupai/).
+
+<a href="https://xiyuez1.github.io/zhupai/"><img src="/images/jupie.jpg" alt="My cat Ju-Pie sitting on the grass" style="width:260px; max-width:100%; border-radius:10px;"></a>
