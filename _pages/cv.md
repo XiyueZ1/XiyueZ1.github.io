@@ -105,7 +105,7 @@ redirect_from:
 <div class="entry">
   <p><strong>Neural Decoding projects</strong></p>
   <div class="row"><span>University of Florida</span><span class="date">Gainesville, FL, USA, Feb 2016 – Apr 2016</span></div>
-  <p class="detail">Analyzed monkey EEG signals using spike-sorting algorithms (PCA, k-means) and decoded EEG responses in a BCI P300 speller and a sensorimotor-rhythm-based cursor control task.</p>
+  <p class="detail">Analyzed monkey neural spike recordings using spike-sorting algorithms (PCA, k-means) and decoded EEG responses in a BCI P300 speller and a sensorimotor-rhythm-based cursor control task.</p>
 </div>
 
 <div class="entry">
