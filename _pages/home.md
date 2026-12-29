@@ -11,6 +11,6 @@ I am a neuroscientist with a Ph.D. from Université Laval. My doctoral research 
 
 Before my Ph.D., I worked for three years as a clinical database programmer at PAREXEL and BeOne Medicines (formerly BeiGene). I built clinical trial databases for oncology, hematology and immunology studies.
 
-I also co-founded iBrainTalk (脑人言), China's earliest brain science communication platforms.
+I also co-founded iBrainTalk (脑人言), one of China's earliest brain science communication platforms.
 
 Outside work, I make small tools for daily life and games. You can find them on my [Beyond Research](/beyond-research/) page.
